@@ -1,0 +1,108 @@
+#################################################
+# Flutter
+#################################################
+
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub/
+build/
+.flutter-versions
+coverage/
+
+# Generated files
+**/generated_plugin_registrant.dart
+
+# IDE
+.idea/
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+#################################################
+# Android
+#################################################
+
+**/android/.gradle/
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+**/android/local.properties
+**/android/key.properties
+**/*.jks
+**/*.keystore
+
+#################################################
+# iOS
+#################################################
+
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+
+#################################################
+# ASP.NET Core
+#################################################
+
+**/bin/
+**/obj/
+**/.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+#################################################
+# Logs
+#################################################
+
+*.log
+
+#################################################
+# Environment Variables
+#################################################
+
+.env
+.env.*
+appsettings.Development.json
+appsettings.Local.json
+
+#################################################
+# Firebase / Google Secrets
+#################################################
+
+**/firebase-adminsdk.json
+**/serviceAccountKey.json
+**/google-services.json.backup
+**/GoogleService-Info.plist.backup
+
+#################################################
+# Certificates / Keys
+#################################################
+
+*.pfx
+*.pem
+*.key
+*.crt
+
+#################################################
+# Node (if used)
+#################################################
+
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+#################################################
+# Temporary Files
+#################################################
+
+*.tmp
+*.temp
+*.cache
